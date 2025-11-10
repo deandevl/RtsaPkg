@@ -1,0 +1,7 @@
+^.*\.Rproj$
+^\.Rproj\.user$
+^LICENSE\.md$
+^README\.md$
+^data-raw$
+^\.github$
+^CRAN-SUBMISSION$
